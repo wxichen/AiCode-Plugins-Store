@@ -626,6 +626,24 @@
         "skill"
       ],
       "version": "1.0.8"
+    },
+    {
+      "id": "wxichen.imbridge",
+      "name": {
+        "zh-CN": "QQ / 微信桥接"
+      },
+      "description": {
+        "zh-CN": "把 QQ 与微信变成 AiCode 的输入输出口，两个通道可以同时在线。QQ 走官方机器人：扫码就能绑定（也可以手填 AppID 与 AppSecret），插件自己连 QQ 网关；微信只需手机扫码授权，不用申请、不用公网 IP。在私聊里发文字，内容直接进 AiCode 会话，模型回什么就回传到聊天，图片与文件双向收发。微信边跑边推，模型每段回复都立刻发出；QQ 一条消息最多回 4 条，边跑边推时过程最多占 3 条，第 4 条始终留给最终结论。每条通道可各自选择回传方式：边跑边推、结束后整段回传，或只发最后结论。插件自己不调用任何模型。来源白名单决定谁能驱动 AiCode，默认是空的。"
+      },
+      "author": "wxichen",
+      "repository": "https://github.com/wxichen/aicode-plugins",
+      "homepage": "https://github.com/wxichen/aicode-plugins/tree/main/imbridge",
+      "license": "MIT",
+      "tags": [
+        "integration"
+      ],
+      "version": "1.4.5",
+      "min_plugin_api_version": "1.0.0"
     }
   ]
 }
